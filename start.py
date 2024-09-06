@@ -1,3 +1,4 @@
+import utils.session
 import csv
 import time
 from selenium import webdriver
